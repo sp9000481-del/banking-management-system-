@@ -71,3 +71,8 @@ print("\nAccount created successfully!")
 print("Welcome,", account.name)
 
 account.display_menu()
+
+with open("bank.txt", "w") as file:
+    file.write(f"Customer Name: {account.name}\n")
+    file.write(f"Account Number: {account.account_no}\n")
+    file.write(f"Final Balance: {account.balance}\n")
